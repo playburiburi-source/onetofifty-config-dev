@@ -13,20 +13,50 @@
     {"lang":"ru","text":"Новый скин «СЛАДКОЕ»!\nЗавершите дуэль с другом\nв приватной комнате,\nчтобы открыть его."}
   ],
   "news": [
-    {"lang":"en","text":"New skins NIGHT SEA\nand KELP FOREST!\nSWEET is now unlocked\nfor everyone."},
-    {"lang":"ko","text":"새 스킨「밤바다」와\n「해초숲」이 나왔어요!\n「달콤」은 이제\n누구나 쓸 수 있어요."},
-    {"lang":"ja","text":"新スキン「夜の海」と\n「海藻の森」が登場！\n「スイート」が\n全員に解放されました。"},
-    {"lang":"de","text":"Neue Skins NACHTMEER\nund TANGWALD!\nSÜSS ist jetzt\nfür alle freigeschaltet."},
-    {"lang":"fr","text":"Nouveaux skins MER NOCTURNE\net FORÊT D'ALGUES !\nSUCRÉ est désormais\ndébloqué pour tous."},
-    {"lang":"es","text":"¡Nuevos aspectos MAR NOCTURNO\ny BOSQUE MARINO!\nDULCE ya está\ndesbloqueado para todos."},
-    {"lang":"pt-BR","text":"Novas skins MAR NOTURNO\ne FLORESTA MARINHA!\nDOCE agora está\nliberada para todos."},
-    {"lang":"it","text":"Nuove skin MARE DI NOTTE\ne FORESTA MARINA!\nDOLCE ora è\nsbloccata per tutti."},
-    {"lang":"zh-Hant","text":"新造型「夜海」與\n「海藻林」登場！\n「甜蜜」現在\n所有人都能使用。"},
-    {"lang":"zh-Hans","text":"新皮肤「夜海」和\n「海藻林」上线！\n「甜蜜」现在\n所有人都能使用。"},
-    {"lang":"ru","text":"Новые скины «НОЧНОЕ МОРЕ»\nи «ПОДВОДНЫЙ ЛЕС»!\nСкин «СЛАДКОЕ» теперь\nоткрыт для всех."}
+    {"lang":"en","text":"A new version is out!\nSmoother play\nand bug fixes."},
+    {"lang":"ko","text":"새 버전이 나왔어요!\n더 부드러워진 플레이와\n버그 수정을 만나 보세요."},
+    {"lang":"ja","text":"新しいバージョンが登場！\nより快適なプレイと\nバグ修正をお届けします。"},
+    {"lang":"de","text":"Eine neue Version ist da!\nFlüssigeres Spiel\nund Fehlerbehebungen."},
+    {"lang":"fr","text":"Une nouvelle version est là !\nJeu plus fluide\net corrections de bugs."},
+    {"lang":"es","text":"¡Hay una nueva versión!\nJuego más fluido\ny errores corregidos."},
+    {"lang":"pt-BR","text":"Nova versão disponível!\nJogo mais fluido\ne correções de bugs."},
+    {"lang":"it","text":"È uscita una nuova versione!\nGioco più fluido\ne bug corretti."},
+    {"lang":"zh-Hant","text":"新版本上線囉！\n遊玩更流暢，\n並修正了錯誤。"},
+    {"lang":"zh-Hans","text":"新版本上线啦！\n游玩更流畅，\n并修复了错误。"},
+    {"lang":"ru","text":"Вышла новая версия!\nИгра стала плавнее,\nошибки исправлены."}
   ],
   "platforms": [
-    {"os":"android","min":"2.0.0","latest":"2.0.3"},
-    {"os":"ios","min":"2.0.0","latest":"2.0.3"}
-  ]
+    {"os":"android","min":"2.0.0","latest":"2.0.9"},
+    {"os":"ios","min":"2.0.0","latest":"2.0.9"}
+  ],
+  "notice": {
+    "id": "2026-12-17-yearend-sale",
+    "title": [
+      {"lang":"en","text":"Year-End Sale"},
+      {"lang":"ko","text":"연말 세일"},
+      {"lang":"ja","text":"年末セール"},
+      {"lang":"de","text":"Jahresend-Sale"},
+      {"lang":"fr","text":"Soldes de fin d'année"},
+      {"lang":"es","text":"Rebajas de fin de año"},
+      {"lang":"pt-BR","text":"Promoção de fim de ano"},
+      {"lang":"it","text":"Saldi di fine anno"},
+      {"lang":"zh-Hant","text":"年末特賣"},
+      {"lang":"zh-Hans","text":"年末特卖"},
+      {"lang":"ru","text":"Новогодняя распродажа"}
+    ],
+    "text": [
+      {"lang":"en","text":"Premium is on sale\nuntil December 31!\nCheck it out in the shop."},
+      {"lang":"ko","text":"12월 31일까지\n프리미엄을 할인가로!\n상점에서 확인해 보세요."},
+      {"lang":"ja","text":"12月31日まで\nプレミアムがセール価格！\nショップをチェックしてね。"},
+      {"lang":"de","text":"Premium ist bis\nzum 31. Dezember reduziert!\nSchau im Shop vorbei."},
+      {"lang":"fr","text":"Premium est en promo\njusqu'au 31 décembre !\nRendez-vous dans la boutique."},
+      {"lang":"es","text":"¡Premium en oferta\nhasta el 31 de diciembre!\nEcha un vistazo en la tienda."},
+      {"lang":"pt-BR","text":"Premium em promoção\naté 31 de dezembro!\nConfira na loja."},
+      {"lang":"it","text":"Premium in offerta\nfino al 31 dicembre!\nDai un'occhiata al negozio."},
+      {"lang":"zh-Hant","text":"至12月31日止\n進階版特價中！\n快到商店看看吧。"},
+      {"lang":"zh-Hans","text":"至12月31日止\n高级版特价中！\n快去商店看看吧。"},
+      {"lang":"ru","text":"Премиум со скидкой\nдо 31 декабря!\nЗагляните в магазин."}
+    ]
+  },
+  "sale_until": "2026-12-31"
 }
